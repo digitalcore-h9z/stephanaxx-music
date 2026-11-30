@@ -73,11 +73,6 @@ h5 {
   font-family: Zodiak-Regular;
 }
 
-p {
-  font-family: Zodiak-Regular;
-  font-size: var(--p);
-  line-height: 1.6;
-}
 /* p,
 li {
   font-size: var(--p);
@@ -92,7 +87,9 @@ p,
 li,
 label {
   font-family: "Inter", sans-serif;
-  font-weight: 700;
+  font-weight: 500;
+  font-size: var(--p);
+  line-height: 1.6;
 }
 
 p,
@@ -225,11 +222,12 @@ nav {
   text-shadow: 0 2px 2px var(--primary-lighter);
 }
 
-.center h2 {
+.tag-line {
   margin-top: var(--space12);
   order: -1;
   color: var(--primary-lighter);
   font-size: var(--h5);
+  font-family: Zodiak-Extrabold;
 }
 .center p {
   margin-top: var(--space24);
@@ -761,7 +759,7 @@ form label {
   outline: none;
   border: 1px solid var(--border);
   background-color: transparent;
-  color: var(--primary-lighter);
+  color: var(--primary);
 }
 
 .message-div textarea {
@@ -777,14 +775,19 @@ form label {
 
 form input::placeholder,
 form textarea::placeholder {
-  color: var(--primary-lighter);
+  color: var(--primary);
+}
+
+form input:focus,
+form textarea:focus {
+  box-shadow: 4px 4px 12px 0 var(--primary);
 }
 
 .name-div,
 .email-div,
 .type-of-request-div,
 .message-div,
-.submit-btn {
+.btn-submit-div {
   margin-top: var(--space24);
   display: flex;
   justify-content: center;
@@ -835,12 +838,15 @@ form input,
   .email-div,
   .type-of-request-div,
   .message-div,
-  .submit-btn {
+  .btn-submit-div {
     margin-top: var(--space24);
     display: flex;
     justify-content: center;
     flex-direction: column;
     width: 100%;
+  }
+  .footer-copy {
+    flex-direction: column;
   }
 }
 
