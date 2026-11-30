@@ -224,10 +224,11 @@ nav {
   text-shadow: 0 2px 2px var(--primary-lighter);
 }
 
-.center h5 {
+.center h2 {
   margin-top: var(--space12);
   order: -1;
   color: var(--primary-lighter);
+  font-size: var(--h5);
 }
 .center p {
   margin-top: var(--space24);
