@@ -76,6 +76,7 @@ h5 {
 p {
   font-family: Zodiak-Regular;
   font-size: var(--p);
+  line-height: 1.6;
 }
 /* p,
 li {
@@ -737,4 +738,13 @@ nav {
   background-color: transparent;
   color: var(--accent);
   transform: scale(1.05) rotate(-3deg) translateY(-5px) skewX(2deg);
+}
+
+.footer-copy p {
+  color: var(--primary);
+  text-align: center;
+}
+
+.footer-copy a {
+  color: var(--primary-lighter);
 }
