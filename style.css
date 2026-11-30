@@ -186,7 +186,7 @@ nav {
   background-color: var(--accent);
   padding: 12px 24px;
   font-weight: 700;
-  border-radius: 2px;
+  border-radius: 12px;
   border: 2px solid var(--accent);
   box-shadow: 8px 8px 12px 0 var(--aceent-shadow);
   transition:
@@ -279,11 +279,11 @@ nav {
   text-decoration: none;
   padding: 12px 24px;
   font-weight: 700;
-  border-radius: 2px;
   transition:
     transform 0.3s ease,
     box-shadow 0.3s ease,
     color 0.3s ease;
+  border-radius: 12px;
   z-index: 1;
 }
 
@@ -435,6 +435,7 @@ nav {
 .about-img img {
   width: 400px;
   height: 600px;
+  border-radius: 12px;
   object-fit: cover;
   box-shadow: -4px -4px 8px 0 var(--card-shadow);
 }
@@ -443,7 +444,7 @@ nav {
   padding: 24px;
   max-width: 600px;
   border: 1px solid var(--border);
-  border-radius: 2px;
+  border-radius: 12px;
   box-shadow: 4px 4px 8px 0 var(--card-shadow);
 }
 
@@ -516,8 +517,16 @@ nav {
 
 /* Music Section */
 
+.music-wrapper iframe {
+  margin-top: var(--space32);
+}
+
 .music-wrapper {
   margin-top: var(--space64);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
 }
 
 .award span {
@@ -622,7 +631,7 @@ nav {
   align-items: center;
   gap: var(--space32);
   border: 1px solid var(--border);
-  border-radius: 26px;
+  border-radius: 12px;
   padding: 24px;
   width: 80%;
   margin: var(--space32) auto;
@@ -632,7 +641,7 @@ nav {
 .card-music img {
   object-fit: cover;
   width: 400px;
-  border-radius: 2px;
+  border-radius: 7px;
   height: 300px;
 }
 
@@ -717,29 +726,111 @@ nav {
   align-items: center;
 }
 
-.btn-contact a {
+form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 24px;
+  width: 100%;
+}
+
+form input {
+  margin-top: var(--space12);
+  padding: 16px;
+  border-radius: 12px;
+  outline: none;
+  border: 1px solid var(--border);
+  background-color: transparent;
+  color: var(--primary-lighter);
+}
+
+form label {
+  color: var(--primary-lighter);
+}
+
+.type-of-request-div select,
+.message-div textarea {
+  margin-top: var(--space12);
+}
+
+.type-of-request-div select {
+  padding: 16px;
+  border-radius: 12px;
+  outline: none;
+  border: 1px solid var(--border);
+  background-color: transparent;
+  color: var(--primary-lighter);
+}
+
+.message-div textarea {
+  resize: none;
+  padding: 16px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  outline: none;
+  background-color: transparent;
+  color: var(--primary-lighter);
+  height: 150px;
+}
+
+form input::placeholder,
+form textarea::placeholder {
+  color: var(--primary-lighter);
+}
+
+.name-div,
+.email-div,
+.type-of-request-div,
+.message-div,
+.submit-btn {
+  margin-top: var(--space24);
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  width: 30%;
+}
+
+form input,
+.type-of-request-div select,
+.message-div textarea,
+.btn-submit-div button {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.btn-submit-div {
+  margin-top: var(--space24);
+}
+
+#submit-btn {
+  cursor: pointer;
+  padding: 24px;
+  width: 100%;
+  border-radius: 12px;
+  background-color: var(--accent);
+
   display: inline-block;
   text-decoration: none;
-  padding: 12px 24px;
   font-weight: 700;
-  border-radius: 2px;
   transition:
     transform 0.3s ease,
     box-shadow 0.3s ease,
     color 0.3s ease;
   z-index: 1;
-  margin-left: var(--space12);
   background-color: var(--accent);
   color: #000;
   border: 2px solid var(--accent);
   box-shadow: 8px 8px 12px 0 var(--aceent-shadow);
 }
 
-.btn-contact a:hover {
+#submit-btn:hover {
   background-color: transparent;
   color: var(--accent);
   transform: scale(1.05) rotate(-3deg) translateY(-5px) skewX(2deg);
 }
+
+/* Footer */
 
 .footer-copy p {
   color: var(--primary);
