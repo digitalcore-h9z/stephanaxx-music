@@ -742,9 +742,16 @@ nav {
 
 .footer-copy p {
   color: var(--primary);
-  text-align: center;
+}
+
+.footer-copy {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: var(--space24);
 }
 
 .footer-copy a {
   color: var(--primary-lighter);
+  margin-left: var(--space8);
 }
