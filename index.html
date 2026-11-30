@@ -17,7 +17,6 @@
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.11/dist/lenis.min.js"></script>
-    <script src="./script.js"></script>
   </head>
 
   <body>
@@ -344,7 +343,11 @@
           </p>
         </div>
         <div class="contact-wrapper">
-          <form action="#" method="post">
+          <form
+            action="https://submit-form.com/faasfy2ep"
+            method="post"
+            novalidate
+          >
             <div class="name-div">
               <label for="name">Name:</label>
               <input
@@ -352,8 +355,15 @@
                 id="name"
                 name="name"
                 placeholder="Exemple"
+                data-error="Please complete the name field."
+                aria-describedby="name-error"
                 required
               />
+              <span
+                class="form-error"
+                id="name-error"
+                aria-live="polite"
+              ></span>
             </div>
 
             <div class="email-div">
@@ -363,13 +373,26 @@
                 id="email"
                 name="email"
                 placeholder="exmemple@gmail.com"
+                data-error="Please complete the email field."
+                aria-describedby="email-error"
                 required
               />
+              <span
+                class="form-error"
+                id="email-error"
+                aria-live="polite"
+              ></span>
             </div>
 
             <div class="type-of-request-div">
               <label for="type-of-request">Type of Request</label>
-              <select name="type-of-request" id="type-of-request">
+              <select
+                name="type-of-request"
+                id="type-of-request"
+                data-error="Please choose a type of request."
+                aria-describedby="type-of-request-error"
+                required
+              >
                 <option value="" disabled selected hidden>
                   Choose an option
                 </option>
@@ -377,6 +400,11 @@
                 <option value="Booking">Booking</option>
                 <option value="Other">Other</option>
               </select>
+              <span
+                class="form-error"
+                id="type-of-request-error"
+                aria-live="polite"
+              ></span>
             </div>
 
             <div class="message-div">
@@ -385,8 +413,15 @@
                 name="message"
                 id="message"
                 placeholder="I want a collaboration..."
+                data-error="Please complete the message field."
+                aria-describedby="message-error"
                 required
               ></textarea>
+              <span
+                class="form-error"
+                id="message-error"
+                aria-live="polite"
+              ></span>
             </div>
 
             <div class="btn-submit-div">
@@ -398,7 +433,7 @@
     </main>
     <footer role="contentinfo">
       <div class="footer-copy">
-        <p>&copy; 2026 All rights reserved. Website created by</p>
+        <p>&copy; StephanAXX. All rights reserved. Website by</p>
         <a
           href="https://andreystate-portofoliu-ro.netlify.app/"
           target="_blank"

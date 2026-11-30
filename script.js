@@ -185,3 +185,63 @@
     init();
   }
 })();
+
+// Validate form script
+
+(() => {
+  "use strict";
+
+  if (window.__formValidationInitialized) return;
+  window.__formValidationInitialized = true;
+
+  const form = document.querySelector(".contact-wrapper form");
+  if (!form) return;
+
+  const fields = Array.from(form.querySelectorAll("input, select, textarea"));
+
+  const setError = (field, message) => {
+    const error = document.getElementById(`${field.id}-error`);
+    if (error) error.textContent = message;
+    field.setAttribute("aria-invalid", "true");
+  };
+
+  const clearError = (field) => {
+    const error = document.getElementById(`${field.id}-error`);
+    if (error) error.textContent = "";
+    field.removeAttribute("aria-invalid");
+  };
+
+  const validateField = (field) => {
+    const isEmpty = field.value.trim() === "";
+
+    if (!isEmpty && field.checkValidity()) {
+      clearError(field);
+      return true;
+    }
+
+    const message = isEmpty
+      ? field.dataset.error || "Please complete this field."
+      : field.validity.typeMismatch
+        ? "Please enter a valid email address."
+        : field.dataset.error || "Please complete this field.";
+    setError(field, message);
+    return false;
+  };
+
+  form.addEventListener("submit", (event) => {
+    const invalidFields = fields.filter((field) => !validateField(field));
+
+    if (invalidFields.length > 0) {
+      event.preventDefault();
+      invalidFields[0].focus();
+    }
+  });
+
+  fields.forEach((field) => {
+    const revalidate = () => {
+      if (field.getAttribute("aria-invalid") === "true") validateField(field);
+    };
+    field.addEventListener("input", revalidate);
+    field.addEventListener("change", revalidate);
+  });
+})();

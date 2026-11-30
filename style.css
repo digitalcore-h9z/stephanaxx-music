@@ -594,6 +594,24 @@ form textarea:focus {
   box-shadow: 4px 4px 12px 0 var(--primary);
 }
 
+.form-error {
+  margin-top: var(--space8);
+  color: var(--danger);
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.form-error:empty {
+  display: none;
+}
+
+form input[aria-invalid="true"],
+form select[aria-invalid="true"],
+form textarea[aria-invalid="true"] {
+  border-color: var(--danger);
+}
+
 .name-div,
 .email-div,
 .type-of-request-div,
