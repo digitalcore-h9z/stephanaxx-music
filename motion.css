@@ -1,0 +1,76 @@
+/* ==========================================================
+   motion.css — Lenis + accesibilitate
+   Se incarca DUPA style.css
+   ========================================================== */
+
+/* ---------- Lenis (CSS recomandat oficial) ---------- */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: clip;
+}
+
+/* Elementele care intra din lateral nu trebuie sa creeze scroll orizontal */
+main {
+  overflow-x: clip;
+}
+
+/* ---------- Focus vizibil: butoane si linkuri ---------- */
+a:focus-visible,
+button:focus-visible {
+  outline: solid 2px var(--primary);
+  outline-offset: 2px;
+}
+
+/* ---------- Toggle animatii ---------- */
+.motion-toggle {
+  position: fixed;
+  right: var(--space16);
+  bottom: var(--space16);
+  z-index: 1000;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space8);
+  padding: var(--space8) var(--space16);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background-color: var(--background);
+  color: var(--primary-lighter);
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.6;
+  cursor: pointer;
+  transition:
+    border-color 0.3s ease,
+    color 0.3s ease;
+}
+
+.motion-toggle:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.motion-toggle-state {
+  padding: 0 var(--space8);
+  border-radius: 8px;
+  background-color: var(--accent);
+  color: #000;
+  font-weight: 700;
+}
+
+.motion-toggle[aria-checked="false"] .motion-toggle-state {
+  background-color: var(--border);
+  color: var(--primary-lighter);
+}
