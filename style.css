@@ -788,7 +788,7 @@ form textarea::placeholder {
   display: flex;
   justify-content: center;
   flex-direction: column;
-  width: 30%;
+  width: 40%;
 }
 
 form input,
@@ -828,6 +828,20 @@ form input,
   background-color: transparent;
   color: var(--accent);
   transform: scale(1.05) rotate(-3deg) translateY(-5px) skewX(2deg);
+}
+
+@media screen and (max-width: 1000px) {
+  .name-div,
+  .email-div,
+  .type-of-request-div,
+  .message-div,
+  .submit-btn {
+    margin-top: var(--space24);
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+  }
 }
 
 /* Footer */
