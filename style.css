@@ -364,7 +364,7 @@ nav {
   .hero-section {
     padding: 0 var(--space24);
   }
-  .center h5 {
+  .tag-line {
     font-size: 20px;
     margin-bottom: var(--space24);
   }
