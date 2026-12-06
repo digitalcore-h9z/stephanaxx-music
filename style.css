@@ -9,6 +9,7 @@
 :root {
   /* Pallete */
   --background: hsl(251 70% 3%);
+  --card-bg: hsl(251 70% 6%);
   --primary: hsl(252 64% 79%);
   --primary-lighter: hsl(252, 64%, 90%);
   --accent: hsl(65 35% 57%);
@@ -23,6 +24,7 @@
   --warning: hsl(52 22% 56%);
   --success: hsl(147 21% 58%);
   --info: hsl(217 34% 65%);
+  --disabled: hsl(0, 0%, 30%);
 
   /* Space */
   --space4: 4px;
@@ -445,6 +447,7 @@ nav {
   border: 1px solid var(--border);
   border-radius: 12px;
   box-shadow: 4px 4px 8px 0 var(--card-shadow);
+  background-color: var(--card-bg);
 }
 
 .social-links h3 {
@@ -553,6 +556,7 @@ form input {
   border: 1px solid var(--border);
   background-color: transparent;
   color: var(--primary-lighter);
+  background-color: var(--card-bg);
 }
 
 form label {
@@ -571,6 +575,7 @@ form label {
   border: 1px solid var(--border);
   background-color: transparent;
   color: var(--primary);
+  background-color: var(--card-bg);
 }
 
 .message-div textarea {
@@ -582,6 +587,7 @@ form label {
   background-color: transparent;
   color: var(--primary-lighter);
   height: 150px;
+  background-color: var(--card-bg);
 }
 
 form input::placeholder,
@@ -679,20 +685,65 @@ form input,
   }
 }
 
+.contact-links ul {
+  margin-top: var(--space12);
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.contact-links {
+  margin-top: var(--space64);
+  list-style: none;
+}
+
+.contact-links li {
+  margin-right: var(--space24);
+  text-decoration: line-through;
+}
+
+.contact-links svg:hover {
+  color: var(--primary-lighter);
+  transform: scale(1.05) rotate(3deg) translateY(-5px) skewX(2deg);
+}
+
+.contact-links svg:not(.reddit-svg) {
+  color: var(--primary);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    color 0.3s ease;
+}
+.reddit-svg {
+  color: var(--disabled);
+}
+
+.reddit-link {
+  pointer-events: none;
+  cursor: default;
+  text-decoration: line-through;
+}
+
 /* Footer */
 
 .footer-copy p {
   color: var(--primary);
 }
 
-.footer-copy {
+.footer-wrapper {
   display: flex;
   justify-content: center;
   align-items: center;
   margin-bottom: var(--space24);
 }
 
+/* .footer-copy {
+  display: flex;
+  align-items: center;
+} */
+
 .footer-copy a {
   color: var(--primary-lighter);
-  margin-left: var(--space8);
+  /* margin-left: var(--space8); */
 }
