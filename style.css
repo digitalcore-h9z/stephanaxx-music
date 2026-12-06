@@ -520,10 +520,12 @@ nav {
 /* Music Section */
 
 .music-wrapper iframe {
-  margin-top: var(--space32);
+  /* margin-top: var(--space32); */
+  background-color: var(--card-bg);
 }
 
 .music-wrapper {
+  margin-top: var(--space64);
   display: flex;
   justify-content: center;
   align-items: center;
