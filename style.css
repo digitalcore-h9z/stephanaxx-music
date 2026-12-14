@@ -8,17 +8,17 @@
 
 :root {
   /* Pallete */
-  --background: hsl(251 70% 3%);
-  --card-bg: hsl(251 70% 6%);
-  --primary: hsl(252 64% 79%);
-  --primary-lighter: hsl(252, 64%, 90%);
-  --accent: hsl(65 35% 57%);
-  --border: hsl(252 20% 23.1%);
+  --background: hsl(242 84.9% 5%);
+  --card-bg: hsl(242 84.9% 7%);
+  --primary: hsl(242 84.9% 81.8%);
+  --primary-lighter: hsl(242 84.9% 91.8%);
+  --accent: hsl(62 84.9% 81.8%);
+  --border: hsl(242, 21%, 30%);
   /* --text: hsl(250 100% 100%); */
   --text-muted: hsl(251 33% 75%);
-  --primary-shadow: hsl(252 64% 79% / 0.3);
-  --aceent-shadow: hsl(65 35% 57% / 0.3);
-  --card-shadow: hsl(252 34% 79% / 0.3);
+  --primary-shadow: hsl(242 84.9% 81.8% / 0.3);
+  --aceent-shadow: hsl(62 84.9% 81.8% / 0.3);
+  --card-shadow: hsl(242 84.9% 30% / 0.3);
 
   --danger: hsl(9 31% 65%);
   --warning: hsl(52 22% 56%);
@@ -522,6 +522,8 @@ nav {
 .music-wrapper iframe {
   /* margin-top: var(--space32); */
   background-color: var(--card-bg);
+  border: 1px solid var(--border);
+  box-shadow: 4px 4px 8px 0 var(--card-shadow);
 }
 
 .music-wrapper {
@@ -559,6 +561,8 @@ form input {
   background-color: transparent;
   color: var(--primary-lighter);
   background-color: var(--card-bg);
+  box-shadow: 4px 4px 8px 0 var(--card-shadow);
+  transition: all ease 0.2s;
 }
 
 form label {
@@ -578,6 +582,8 @@ form label {
   background-color: transparent;
   color: var(--primary);
   background-color: var(--card-bg);
+  box-shadow: 4px 4px 8px 0 var(--card-shadow);
+  transition: all ease 0.2s;
 }
 
 .message-div textarea {
@@ -590,6 +596,8 @@ form label {
   color: var(--primary-lighter);
   height: 150px;
   background-color: var(--card-bg);
+  box-shadow: 4px 4px 8px 0 var(--card-shadow);
+  transition: all ease 0.2s;
 }
 
 form input::placeholder,
